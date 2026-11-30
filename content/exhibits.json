@@ -4,7 +4,7 @@
     {
       "id": "b1",
       "kind": "art",
-      "cue": null,
+      "cue": "Vestmark",
       "kicker": "Briefing · Ministry of Foreign Affairs",
       "title": "Welcome to Vestmark",
       "lead": "A small Nordic kingdom on the North Atlantic. You are its investors today.",
@@ -13,7 +13,7 @@
     {
       "id": "b2",
       "kind": "stats",
-      "cue": null,
+      "cue": "bills",
       "kicker": "Briefing · Vestmark at a glance",
       "title": "What pays Vestmark's bills",
       "stats": [
@@ -35,7 +35,7 @@
     {
       "id": "b3",
       "kind": "list",
-      "cue": null,
+      "cue": "islands",
       "kicker": "Briefing · The Isfjell Islands",
       "title": "The islands in the north",
       "bullets": [
@@ -47,7 +47,7 @@
     {
       "id": "b4",
       "kind": "list",
-      "cue": null,
+      "cue": "Home Rule",
       "kicker": "Briefing · The Isfjell Home Rule movement",
       "title": "\"Our waters, our decisions\"",
       "bullets": [
@@ -59,7 +59,7 @@
     {
       "id": "b5",
       "kind": "list",
-      "cue": null,
+      "cue": "Borea",
       "kicker": "Briefing · Security",
       "title": "Trouble to the east",
       "bullets": [
@@ -70,7 +70,7 @@
     {
       "id": "b6",
       "kind": "list",
-      "cue": null,
+      "cue": "Espérance",
       "kicker": "Briefing · Overseas",
       "title": "Port Espérance",
       "bullets": [
@@ -81,7 +81,7 @@
     {
       "id": "b7",
       "kind": "list",
-      "cue": null,
+      "cue": "referendums",
       "kicker": "Briefing · How Vestmark decides",
       "title": "Your job today",
       "bullets": [
@@ -96,7 +96,7 @@
       {
         "id": "eu1",
         "kind": "stats",
-        "cue": null,
+        "cue": "twenty-seven",
         "kicker": "Exhibit A · European Union",
         "title": "27 countries. One market.",
         "stats": [
@@ -117,7 +117,7 @@
       {
         "id": "eu2",
         "kind": "list",
-        "cue": null,
+        "cue": "tariffs",
         "kicker": "Exhibit B · The single market",
         "title": "Trade with no tariffs",
         "bullets": [
@@ -129,7 +129,7 @@
       {
         "id": "eu3",
         "kind": "list",
-        "cue": null,
+        "cue": "Fish",
         "kicker": "Exhibit C · Shared rules",
         "title": "Fish don't respect borders",
         "bullets": [
@@ -141,7 +141,7 @@
       {
         "id": "eu4",
         "kind": "list",
-        "cue": null,
+        "cue": "seat",
         "kicker": "Exhibit D · A seat at the table",
         "title": "A voice in Europe",
         "bullets": [
@@ -155,7 +155,7 @@
       {
         "id": "nato1",
         "kind": "stats",
-        "cue": null,
+        "cue": "Article 5",
         "kicker": "Exhibit A · NATO",
         "title": "Article 5",
         "lead": "An armed attack against one member is treated as an attack against them all.",
@@ -177,7 +177,7 @@
       {
         "id": "nato2",
         "kind": "list",
-        "cue": null,
+        "cue": "patrol",
         "kicker": "Exhibit B · What members do",
         "title": "Defense is a team sport",
         "bullets": [
@@ -189,7 +189,7 @@
       {
         "id": "nato3",
         "kind": "list",
-        "cue": null,
+        "cue": "price",
         "kicker": "Exhibit C · The price of admission",
         "title": "What NATO asks",
         "bullets": [
@@ -203,7 +203,7 @@
       {
         "id": "un1",
         "kind": "stats",
-        "cue": null,
+        "cue": "one hundred ninety-three",
         "kicker": "Exhibit A · United Nations",
         "title": "Nearly every country on Earth",
         "stats": [
@@ -224,7 +224,7 @@
       {
         "id": "un2",
         "kind": "list",
-        "cue": null,
+        "cue": "Sea",
         "kicker": "Exhibit B · The Law of the Sea (UNCLOS)",
         "title": "Your 200 nautical miles",
         "bullets": [
@@ -236,7 +236,7 @@
       {
         "id": "un3",
         "kind": "list",
-        "cue": null,
+        "cue": "self-determination",
         "kicker": "Exhibit C · Peoples and votes",
         "title": "Self-determination",
         "bullets": [
@@ -248,7 +248,7 @@
       {
         "id": "un4",
         "kind": "list",
-        "cue": null,
+        "cue": "Security Council",
         "kicker": "Exhibit D · How decisions get made",
         "title": "Every voice counts. Some count more.",
         "bullets": [
@@ -262,7 +262,7 @@
       {
         "id": "ac1",
         "kind": "stats",
-        "cue": null,
+        "cue": "eight",
         "kicker": "Exhibit A · Arctic Council",
         "title": "The people who live up north",
         "stats": [
@@ -283,7 +283,7 @@
       {
         "id": "ac2",
         "kind": "list",
-        "cue": null,
+        "cue": "permanent",
         "kicker": "Exhibit B · Indigenous peoples at the table",
         "title": "A permanent seat",
         "bullets": [
@@ -295,7 +295,7 @@
       {
         "id": "ac3",
         "kind": "list",
-        "cue": null,
+        "cue": "ice",
         "kicker": "Exhibit C · Rules for a melting Arctic",
         "title": "When the ice opens",
         "bullets": [
@@ -307,7 +307,7 @@
       {
         "id": "ac4",
         "kind": "list",
-        "cue": null,
+        "cue": "consensus",
         "kicker": "Exhibit D · How it works",
         "title": "Small, cheap, by agreement",
         "bullets": [
@@ -321,7 +321,7 @@
       {
         "id": "op1",
         "kind": "stats",
-        "cue": null,
+        "cue": "1960",
         "kicker": "Exhibit A · OPEC",
         "title": "The producers' club",
         "stats": [
@@ -342,7 +342,7 @@
       {
         "id": "op2",
         "kind": "list",
-        "cue": null,
+        "cue": "produce",
         "kicker": "Exhibit B · How OPEC works",
         "title": "Producing together",
         "bullets": [
@@ -354,7 +354,7 @@
       {
         "id": "op3",
         "kind": "list",
-        "cue": null,
+        "cue": "continents",
         "kicker": "Exhibit C · Who's in",
         "title": "Members on three continents",
         "bullets": [
@@ -368,7 +368,7 @@
       {
         "id": "us1",
         "kind": "stats",
-        "cue": null,
+        "cue": "2008",
         "kicker": "Exhibit A · UNASUR",
         "title": "The Union of South American Nations",
         "stats": [
@@ -389,7 +389,7 @@
       {
         "id": "us2",
         "kind": "art",
-        "cue": null,
+        "cue": "equator",
         "kicker": "Exhibit B · Our home",
         "title": "A headquarters on the equator",
         "lead": "A landmark building beside the Middle of the World monument outside Quito, built for more than $40 million.",
@@ -398,7 +398,7 @@
       {
         "id": "us3",
         "kind": "list",
-        "cue": null,
+        "cue": "parliament",
         "kicker": "Exhibit C · The dream",
         "title": "One continent, one future",
         "bullets": [
@@ -410,7 +410,7 @@
       {
         "id": "us4",
         "kind": "list",
-        "cue": null,
+        "cue": "Espérance",
         "kicker": "Exhibit D · Why Vestmark?",
         "title": "Port Espérance is South American",
         "bullets": [
