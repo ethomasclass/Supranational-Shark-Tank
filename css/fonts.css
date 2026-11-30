@@ -1,0 +1,2 @@
+/* Self-hosted fonts (latin subset), so the site works even where Google Fonts is blocked. */
+@font-face { font-family: 'Archivo'; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; src: url(../assets/fonts/archivo-latin-wdth.woff2) format('woff2-variations'), url(../assets/fonts/archivo-latin-wdth.woff2) format('woff2'); }

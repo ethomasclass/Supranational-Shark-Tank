@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shark Tank: Supranational Edition: Investor Tracker</title>
+  <meta name="description" content="Printable investor tracker for Shark Tank: Supranational Edition. Vestmark briefing clues, a box for each pitch with a Unit 4 connection question, the World Events scoreboard, and a free-response question.">
+  <link rel="stylesheet" href="css/fonts.css">
+  <style>
+    /* Black-and-white student handout: Archivo throughout, structure from rules and tabs. */
+    :root { --ink: #111; --muted: #555; --label: #333; --line: #bdbdbd; --rule: #9a9a9a; --tint: #ececec; --tint-soft: #f5f5f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #cfcfcf; color: var(--ink); font-family: 'Archivo', system-ui, sans-serif; font-size: 10pt; line-height: 1.3; }
+    .page { width: 8.5in; height: 11in; margin: .3in auto; background: #fff; padding: .5in .55in; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+    .topbar { position: absolute; left: 0; right: 0; top: 0; height: .16in; background: var(--ink); }
+    .hdr { display: grid; grid-template-columns: auto 1fr auto; gap: 0 .16in; align-items: center; }
+    .num { font-weight: 900; font-stretch: 85%; font-size: 30pt; line-height: 1; border: 3px solid var(--ink); padding: .02in .08in; }
+    .kicker { font-weight: 800; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--label); }
+    h1 { margin: .02in 0 0; font-weight: 900; font-size: 22pt; line-height: 1; text-transform: uppercase; white-space: nowrap; }
+    .doc-tab { display: inline-block; background: var(--ink); color: #fff; font-weight: 800; font-size: 7.5pt; letter-spacing: .14em; padding: .03in .09in; margin-top: .06in; }
+    .credit { width: .85in; height: .85in; }
+    .nameline { display: flex; gap: .2in; margin: .12in 0 .06in; font-weight: 700; font-size: 9.5pt; }
+    .nameline span { flex: 1; border-bottom: 1px solid var(--ink); height: .24in; }
+    .nameline span.s { flex: .35; }
+    .dbl { border-top: 5px double var(--ink); margin-bottom: .1in; }
+    .eq-box { display: flex; border: 3px solid var(--ink); margin-bottom: .1in; }
+    .eq-box .tag { background: var(--ink); color: #fff; font-weight: 800; font-size: 7.5pt; letter-spacing: .12em; padding: .06in .1in; display: flex; align-items: center; text-align: center; line-height: 1.15; width: 1.05in; }
+    .eq-box .q { flex: 1; font-weight: 800; font-size: 12pt; padding: .06in .12in; line-height: 1.25; }
+    .run { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--ink); padding-bottom: .05in; margin-bottom: .1in; }
+    .run b { font-weight: 900; font-size: 11pt; }
+    .run b span { border: 2px solid var(--ink); padding: 0 .05in; margin-right: .06in; }
+    .run em { font-style: normal; font-weight: 800; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; }
+    .directions { background: var(--tint); border: 2px solid var(--ink); padding: .08in .12in; font-size: 9.2pt; line-height: 1.38; margin-bottom: .1in; }
+    .directions ol { margin: .03in 0 0; padding-left: .2in; }
+    .tab { display: inline-block; background: var(--ink); color: #fff; font-weight: 800; font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; padding: .03in .09in; }
+    .lines i { display: block; border-bottom: 1px solid var(--rule); height: .27in; }
+    /* briefing clues */
+    .clues { border: 2.5px solid var(--ink); padding: .06in .12in .08in; margin-bottom: .1in; }
+    .clues p { margin: .03in 0 .04in; font-size: 9pt; }
+    .cgrid { display: grid; grid-template-columns: 1fr 1fr; gap: .03in .22in; }
+    .cgrid div { font-weight: 800; font-size: 8pt; }
+    .needs { border: 2.5px solid var(--ink); padding: .06in .12in .08in; margin-bottom: .1in; }
+    .needs .row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: .16in; margin-top: .04in; }
+    .needs .row3 div { display: flex; gap: .06in; align-items: flex-end; font-weight: 900; font-size: 11pt; }
+    .needs .row3 div i { flex: 1; border-bottom: 1px solid var(--rule); height: .3in; }
+    /* membership slots */
+    .slots { border: 2.5px solid var(--ink); padding: .06in .12in .08in; }
+    .slots p { margin: .03in 0 .06in; font-size: 9pt; }
+    .slotrow { display: grid; grid-template-columns: repeat(3, 1fr); gap: .14in; }
+    .slot { border: 1.5px solid var(--ink); padding: .05in .08in; }
+    .slot .n { display: inline-grid; place-items: center; width: .26in; height: .26in; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 10pt; }
+    .slot .f { display: flex; align-items: flex-end; gap: .05in; font-size: 7.5pt; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin-top: .04in; }
+    .slot .f i { flex: 1; border-bottom: 1px solid var(--rule); height: .26in; font-style: normal; }
+    .terms { border: 2.5px solid var(--ink); padding: .06in .12in .08in; margin-top: .1in; }
+    .tgrid { display: grid; grid-template-columns: 1fr 1fr; gap: .04in .22in; margin-top: .04in; }
+    .tgrid b { font-size: 8.5pt; }
+    /* org box */
+    .org { border: 2.5px solid var(--ink); margin-bottom: .1in; display: flex; flex-direction: column; }
+    .o-head { display: flex; align-items: center; gap: .12in; padding: .04in .12in; border-bottom: 1.5px solid var(--ink); }
+    .pitchno { width: .5in; height: .5in; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; text-align: center; font-weight: 800; font-size: 5.5pt; letter-spacing: .08em; line-height: 1.05; flex: none; }
+    .pitchno b { display: block; width: .26in; height: .2in; background: #fff; border-radius: 2px; margin: .02in auto 0; }
+    .o-name { flex: 1; }
+    .o-name h2 { margin: 0; font-weight: 900; font-size: 14pt; line-height: 1.05; }
+    .o-name div { font-size: 8.3pt; color: var(--muted); font-weight: 600; }
+    .o-head img { width: .62in; height: .62in; object-fit: cover; object-position: top; border: 2px solid var(--ink); filter: grayscale(1); }
+    .row { padding: .04in .12in .02in; border-bottom: 1px solid var(--line); font-size: 9pt; }
+    .row .lines i { height: .25in; }
+    .connect { background: var(--tint-soft); padding: .04in .12in .03in; border-bottom: 1.5px solid var(--ink); }
+    .connect .tab { margin-bottom: .03in; }
+    .connect .qq { font-size: 9pt; line-height: 1.3; margin-top: .02in; }
+    .connect .lines i { height: .25in; }
+    .decide { display: grid; grid-template-columns: auto auto 1fr 1fr; gap: .14in; padding: .05in .12in; align-items: center; }
+    .decide .ck { display: flex; align-items: center; gap: .05in; font-weight: 900; font-size: 9pt; letter-spacing: .06em; }
+    .decide .ck::before { content: ''; width: .16in; height: .16in; border: 1.8px solid var(--ink); }
+    .decide div.m { display: flex; align-items: center; gap: .05in; font-weight: 700; font-size: 7.5pt; line-height: 1.05; }
+    .decide .l { width: .2in; height: .2in; border: 1.5px solid var(--ink); border-radius: 50%; display: grid; place-items: center; font-weight: 900; font-size: 8pt; flex: none; }
+    .decide .box { flex: 1; border: 1.5px solid var(--ink); height: .28in; padding-left: .04in; display: flex; align-items: center; font-weight: 800; }
+    /* scoreboard */
+    .sl { font-weight: 800; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; margin: .06in 0 .04in; }
+    table.score { width: 100%; border-collapse: collapse; margin-bottom: .06in; }
+    table.score th { background: var(--ink); color: #fff; font-weight: 800; font-size: 7pt; letter-spacing: .08em; text-transform: uppercase; padding: .04in .05in; text-align: left; line-height: 1.15; }
+    table.score th small { display: block; font-weight: 600; letter-spacing: 0; text-transform: none; font-size: 7pt; opacity: .85; }
+    table.score td { border: 1px solid var(--ink); height: .36in; padding: .02in .05in; font-weight: 800; font-size: 9pt; vertical-align: middle; }
+    table.score td.n { width: .3in; text-align: center; font-weight: 900; }
+    table.score tr.tot td { border: 2.5px solid var(--ink); }
+    .events { border: 2.5px solid var(--ink); padding: .05in .12in .06in; margin-bottom: .1in; }
+    .evgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .22in; }
+    .reflect { border: 2.5px solid var(--ink); padding: .05in .12in .06in; margin-bottom: .1in; }
+    .frq { border: 2.5px solid var(--ink); padding: .07in .14in .06in; }
+    .frq-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: .05in; }
+    .frq-unit { font-weight: 800; font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; color: var(--label); }
+    .stim { background: var(--tint); border-left: 5px solid var(--ink); padding: .06in .1in; font-size: 9pt; line-height: 1.38; margin-bottom: .04in; }
+    .fq { display: grid; grid-template-columns: .28in 1fr; gap: 0 .04in; margin-top: .05in; font-size: 9.6pt; }
+    .fq > span { width: .22in; height: .22in; background: var(--ink); color: #fff; font-weight: 900; font-size: 9pt; display: grid; place-items: center; }
+    .fq .lines i { height: .26in; }
+    .foot { margin-top: auto; padding-top: .05in; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font-size: 7pt; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--label); }
+    .tools { text-align: center; margin: 14px; font-family: system-ui; }
+    .tools button { font: inherit; padding: 8px 18px; border-radius: 6px; border: 1px solid #555; background: #fff; cursor: pointer; }
+    @media print {
+      body { background: #fff; }
+      .page { margin: 0; box-shadow: none; }
+      .page + .page { break-before: page; }
+      .tools { display: none; }
+    }
+    @page { size: letter; margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="tools"><button onclick="print()">Print the tracker</button></div>
+  <div id="pages"></div>
+
+  <script>
+    // Each organization gets its own box because the pitch order is shuffled every period:
+    // students find the box when a pitch starts and write its number in the black circle.
+    const O = [
+      { id: 'vandenberg', name: 'European Union', who: 'Margit Vandenberg, trade commissioner, Brussels',
+        q: 'The EU sets fishing limits for all its members. Explain how joining the EU would make Vestmark give up some of its <b>sovereignty</b>.' },
+      { id: 'okafor', name: 'NATO', who: 'Gen. Ruth Okafor-Brandt, Allied Command',
+        q: 'Article 5 says an attack on one member is an attack on all. Why would a small state next to a stronger neighbor want this? What would NATO ask in return?' },
+      { id: 'diallo', name: 'United Nations', who: 'Amadou Diallo, senior diplomat, New York',
+        q: 'The UN supports <b>self-determination</b>. How could the UN help if the Isfjell Islands hold a vote on home rule?' },
+      { id: 'aikio', name: 'Arctic Council', who: 'Nils Aikio, Saami Council delegate',
+        q: 'Indigenous groups have a permanent seat on the Arctic Council. Could joining act as a <b>centripetal force</b> that pulls the islanders closer to Vestmark? Explain.' },
+      { id: 'haddad', name: 'OPEC', who: 'Dr. Leila Haddad, OPEC Secretariat, Vienna',
+        q: 'OPEC members agree on how much oil each one pumps. What could happen to Vestmark\'s oil money if world oil prices fell?' },
+      { id: 'valcarcel', name: 'UNASUR', who: 'Rodrigo Valcárcel, secretary for integration, Quito',
+        q: 'UNASUR is a union of South American states. How strong is Vestmark\'s claim to join? Name ONE thing you would want to know before investing.' },
+    ];
+    const lines = (n) => `<div class="lines">${'<i></i>'.repeat(n)}</div>`;
+    const TOTAL = 4;
+    const foot = (p) => `<div class="foot"><span>Shark Tank: Supranational Edition | AP Human Geography Unit 4</span><span>Page ${p} of ${TOTAL}</span></div>`;
+    const run = (right) => `<div class="topbar"></div><div class="run"><b><span>4.9</span>Shark Tank: Supranational Edition</b><em>${right}</em></div>`;
+    const credit = `<svg class="credit" viewBox="0 0 100 100" aria-label="Teacher credit">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="#111" stroke-width="3.5"/>
+        <path id="arc" d="M 14 50 A 36 36 0 0 1 86 50" fill="none"/>
+        <text font-family="Archivo" font-weight="800" font-size="9.6" letter-spacing="1.2" fill="#111"><textPath href="#arc" startOffset="50%" text-anchor="middle">TEACHER CREDIT</textPath></text>
+      </svg>`;
+    const org = (o) => `
+      <section class="org">
+        <div class="o-head">
+          <div class="pitchno">PITCH<b></b></div>
+          <div class="o-name"><h2>${o.name}</h2><div>${o.who}</div></div>
+          <img src="assets/img/heads/${o.id}.png" alt="">
+        </div>
+        <div class="row"><b>The promise.</b> What does this organization offer Vestmark?${lines(1)}</div>
+        <div class="row"><b>The cost.</b> What would Vestmark have to give up or follow? Use a briefing clue.${lines(1)}</div>
+        <div class="connect"><span class="tab">Unit 4 connection</span>
+          <div class="qq">${o.q}</div>${lines(2)}
+        </div>
+        <div class="decide">
+          <span class="ck">JOIN</span><span class="ck">PASS</span>
+          <div class="m"><span class="l">A</span>Left to<br>invest<span class="box">$</span></div>
+          <div class="m"><span class="l">B</span>I invest<span class="box">$</span></div>
+        </div>
+      </section>`;
+
+    const p1 = `<section class="page"><div class="topbar"></div>
+      <div class="hdr" style="margin-top:.04in">
+        <div class="num">4.9</div>
+        <div><div class="kicker">Unit 4 · Topics 4.8 to 4.10 · Challenges to Sovereignty</div><h1>Shark Tank: Supranational</h1><span class="doc-tab">INVESTOR TRACKER</span></div>
+        ${credit}
+      </div>
+      <div class="nameline">Name <span></span> Date <span class="s"></span> Period <span class="s"></span></div>
+      <div class="dbl"></div>
+      <div class="eq-box"><div class="tag">ESSENTIAL QUESTION</div><div class="q">When is it worth giving up some sovereignty to join a supranational organization?</div></div>
+      <div class="directions"><b>Your class is the government of Vestmark, a small Nordic kingdom.</b> Six envoys will pitch their organizations. You have <b>$1,000</b> to invest.
+        <ol>
+          <li>After each pitch, check JOIN or PASS. Every choice is final, and you won't hear the next pitch first.</li>
+          <li>You can join no more than <b>3</b> organizations. Joining costs at least $100, in steps of $100.</li>
+          <li>Unspent money is worth nothing. Your 3rd membership takes everything you have left.</li>
+          <li>Every membership costs some sovereignty. That cost comes off your score at the end.</li>
+        </ol></div>
+      <div class="clues"><span class="tab">Start here · Read the country</span>
+        <p>While Foreign Minister Holmvik gives the briefing, write ONE clue for each. Use them to judge every pitch.</p>
+        <div class="cgrid">
+          <div>What pays Vestmark's bills${lines(1)}</div><div>Who Vestmark trades with most${lines(1)}</div>
+          <div>Life on the Isfjell Islands${lines(1)}</div><div>What the Home Rule movement wants${lines(1)}</div>
+          <div>The threat from the Borea Federation${lines(1)}</div><div>How voters feel about their fishing waters${lines(1)}</div>
+        </div>
+      </div>
+      <div class="needs"><span class="tab">Before the pitches · Vestmark's top 3 needs</span>
+        <p style="margin:.03in 0 0;font-size:9pt">Based on the briefing, what does Vestmark need most? Rank them.</p>
+        <div class="row3"><div>1<i></i></div><div>2<i></i></div><div>3<i></i></div></div>
+      </div>
+      <div class="slots"><span class="tab">Membership tracker · 3 slots</span>
+        <p>Each time you JOIN, fill in a slot. When all three are full, you pass on every pitch that is left.</p>
+        <div class="slotrow">
+          ${[1,2,3].map((n) => `<div class="slot"><span class="n">${n}</span><div class="f">Org<i></i></div><div class="f">$<i></i></div></div>`).join('')}
+        </div>
+      </div>
+      <div class="terms"><span class="tab">Key terms · define each in your own words as you hear it</span>
+        <div class="tgrid">
+          <div><b>Sovereignty</b>${lines(1)}</div><div><b>Supranationalism</b>${lines(1)}</div>
+          <div><b>Devolution</b>${lines(1)}</div><div><b>Centrifugal / centripetal force</b>${lines(1)}</div>
+        </div>
+      </div>
+      ${foot(1)}</section>`;
+    const p2 = `<section class="page">${run('Pitch boxes')}${org(O[0])}${org(O[1])}${org(O[2])}${foot(2)}</section>`;
+    const p3 = `<section class="page">${run('Pitch boxes')}${org(O[3])}${org(O[4])}${org(O[5])}${foot(3)}</section>`;
+    const p4 = `<section class="page">${run('World events · Scoreboard · Free response')}
+      <div class="sl">1 · World events: write each event and which organizations it hit</div>
+      <div class="events"><div class="evgrid">${lines(3)}${lines(3)}</div></div>
+      <div class="sl">2 · Scoreboard: one row for each organization you joined</div>
+      <table class="score">
+        <tr><th></th><th>Organization</th><th>B · Invested</th><th>C · Made per $1</th><th>D · Return<small>D = B × C</small></th><th>E · Events<small>+ or −</small></th><th>F · Sovereignty cost</th><th>Net<small>D + E − F</small></th></tr>
+        ${[1,2,3].map((n) => `<tr><td class="n">${n}</td><td></td><td>$</td><td></td><td>$</td><td>$</td><td>−$</td><td>$</td></tr>`).join('')}
+        <tr class="tot"><td class="n"></td><td colspan="6" style="text-align:right">TOTAL WORTH AT THE END (add the Net column)</td><td>$</td></tr>
+      </table>
+      <div class="reflect"><span class="tab">3 · Look back</span>
+        <div style="font-size:9.2pt;margin-top:.03in"><b>Which membership cost Vestmark the most sovereignty? Was it worth it?</b> Use a number from your scoreboard.</div>${lines(2)}
+      </div>
+      <div class="frq">
+        <div class="frq-head"><span class="tab">4 · Free response</span><span class="frq-unit">Topics 4.8 to 4.10 · use the AMSCO reading and the game</span></div>
+        <div class="stim"><b>Norway</b> is a member of NATO and the Arctic Council, but its voters said no to joining the European Union in 1972 and again in 1994. <b>Greenland</b>, a self-governing part of the Kingdom of Denmark, voted to leave the European Community in 1982 and left in 1985. In both places, control of fishing waters was a major issue.</div>
+        <div class="fq"><span>A</span><div><b>Define</b> supranationalism.${lines(1)}</div></div>
+        <div class="fq"><span>B</span><div><b>Describe</b> ONE way joining the EU limits a member state's sovereignty.${lines(2)}</div></div>
+        <div class="fq"><span>C</span><div><b>Explain</b> why a state like Norway might join NATO but stay out of the EU.${lines(2)}</div></div>
+        <div class="fq"><span>D</span><div><b>Explain</b> how a devolution movement like Isfjell Home Rule can act as a centrifugal force.${lines(2)}</div></div>
+        <div class="fq"><span>E</span><div><b>Answer the Essential Question</b> using TWO key terms: when is it worth giving up some sovereignty?${lines(2)}</div></div>
+      </div>
+      ${foot(4)}</section>`;
+    document.getElementById('pages').innerHTML = p1 + p2 + p3 + p4;
+  </script>
+</body>
+</html>
