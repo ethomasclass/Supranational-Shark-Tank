@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" font-family="Segoe UI, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="sea" x1="0" x2="1">
+      <stop offset="0" stop-color="#7fb6d6"/><stop offset="1" stop-color="#1f4f7a"/>
+    </linearGradient>
+  </defs>
+  <!-- land -->
+  <path d="M0 0 H110 C95 60 130 110 105 170 C85 230 125 290 100 350 C80 420 120 480 98 600 H0 Z" fill="#c9a45c" stroke="#0f1b33" stroke-width="3"/>
+  <text x="52" y="300" fill="#0f1b33" font-size="26" font-weight="800" text-anchor="middle" transform="rotate(-90 52 300)">VESTMARK COAST</text>
+  <!-- zones (not to scale) -->
+  <rect x="112" y="0" width="488" height="600" fill="url(#sea)"/>
+  <rect x="112" y="0" width="70" height="600" fill="#2f7fa8" opacity=".55"/>
+  <rect x="182" y="0" width="55" height="600" fill="#2a6f98" opacity=".35"/>
+  <rect x="237" y="0" width="263" height="600" fill="#c9a45c" opacity=".28"/>
+  <line x1="182" y1="0" x2="182" y2="600" stroke="#fff" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="237" y1="0" x2="237" y2="600" stroke="#fff" stroke-width="2" stroke-dasharray="8 6"/>
+  <line x1="500" y1="0" x2="500" y2="600" stroke="#f1d48f" stroke-width="4"/>
+  <!-- labels -->
+  <g fill="#fff" font-weight="800" text-anchor="middle">
+    <text x="147" y="40" font-size="20">12</text><text x="147" y="60" font-size="13">nm</text>
+    <text x="209" y="40" font-size="20">24</text><text x="209" y="60" font-size="13">nm</text>
+    <text x="500" y="40" font-size="22" fill="#f1d48f">200 nm</text>
+  </g>
+  <g fill="#fff" font-size="17" font-weight="700" text-anchor="middle">
+    <text transform="translate(147 330) rotate(-90)">Territorial sea</text>
+    <text transform="translate(209 330) rotate(-90)">Contiguous zone</text>
+  </g>
+  <g fill="#fff" text-anchor="middle">
+    <text x="368" y="270" font-size="26" font-weight="800">Exclusive</text>
+    <text x="368" y="302" font-size="26" font-weight="800">Economic Zone</text>
+    <text x="368" y="336" font-size="16">Your fish, oil and gas</text>
+  </g>
+  <g fill="#e8eef6" text-anchor="middle">
+    <text x="550" y="290" font-size="17" font-weight="700">High</text>
+    <text x="550" y="312" font-size="17" font-weight="700">seas</text>
+  </g>
+  <!-- boats -->
+  <g fill="#0f1b33"><path d="M330 470 h44 l-8 12 h-28 z"/><rect x="348" y="452" width="4" height="18"/></g>
+  <g fill="#0f1b33"><path d="M530 420 h44 l-8 12 h-28 z"/><rect x="548" y="402" width="4" height="18"/></g>
+  <text x="300" y="585" fill="#e8eef6" font-size="13" text-anchor="middle" opacity=".85">Not to scale · 1 nautical mile = 1.85 km</text>
+</svg>
