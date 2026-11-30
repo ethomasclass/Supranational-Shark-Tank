@@ -1,0 +1,424 @@
+{
+  "_note": "Screen slides shown on the stage screen during the briefing and each pitch. 'cue' is the script word that brings each slide up; it is filled in once the scripts are final. 'art' slides get an illustration from Google Flow with all text laid over it in code. Facts checked Nov 30, 2026.",
+  "briefing": [
+    {
+      "id": "b1",
+      "kind": "art",
+      "cue": null,
+      "kicker": "Briefing · Ministry of Foreign Affairs",
+      "title": "Welcome to Vestmark",
+      "lead": "A small Nordic kingdom on the North Atlantic. You are its investors today.",
+      "art": "Illustrated map of Vestmark: a rugged homeland coast on the North Atlantic, the Isfjell Islands far to the north with sea ice, and an inset of Port Espérance on the north coast of South America. Labels added in code."
+    },
+    {
+      "id": "b2",
+      "kind": "stats",
+      "cue": null,
+      "kicker": "Briefing · Vestmark at a glance",
+      "title": "What pays Vestmark's bills",
+      "stats": [
+        {
+          "big": "5 million",
+          "small": "people"
+        },
+        {
+          "big": "40%",
+          "small": "of exports are oil and gas"
+        },
+        {
+          "big": "60%",
+          "small": "of trade is with EU countries"
+        }
+      ],
+      "lead": "Fishing is the biggest employer on the Isfjell Islands, and a big part of how Vestmark sees itself."
+    },
+    {
+      "id": "b3",
+      "kind": "list",
+      "cue": null,
+      "kicker": "Briefing · The Isfjell Islands",
+      "title": "The islands in the north",
+      "bullets": [
+        "Melting sea ice is opening new shipping lanes right past the islands.",
+        "Fishing is everything there: jobs, food, family history.",
+        "Most islanders are Indigenous and fishing families who feel the capital decides for them."
+      ]
+    },
+    {
+      "id": "b4",
+      "kind": "list",
+      "cue": null,
+      "kicker": "Briefing · The Isfjell Home Rule movement",
+      "title": "\"Our waters, our decisions\"",
+      "bullets": [
+        "Islanders want to run their own fishing, schools and language policy.",
+        "The movement is growing, and a vote on home rule is coming.",
+        "Islanders say people far away have never understood their waters, and they don't want outsiders writing their fishing rules."
+      ]
+    },
+    {
+      "id": "b5",
+      "kind": "list",
+      "cue": null,
+      "kicker": "Briefing · Security",
+      "title": "Trouble to the east",
+      "bullets": [
+        "The Borea Federation, a large power to the east, keeps sending ships and planes near the Isfjell Islands.",
+        "Vestmark's army is small and professional. It cannot defend the islands alone."
+      ]
+    },
+    {
+      "id": "b6",
+      "kind": "list",
+      "cue": null,
+      "kicker": "Briefing · Overseas",
+      "title": "Port Espérance",
+      "bullets": [
+        "A former colony, now an overseas territory on the north coast of South America.",
+        "It is small and far from home, but it gives Vestmark a foothold on another continent."
+      ]
+    },
+    {
+      "id": "b7",
+      "kind": "list",
+      "cue": null,
+      "kicker": "Briefing · How Vestmark decides",
+      "title": "Your job today",
+      "bullets": [
+        "Vestmark holds referendums on big questions. Voters have twice said no to giving up control of their fishing waters.",
+        "You have $1,000. You can join up to 3 organizations, and every decision is final.",
+        "Joining means sharing some of your sovereignty. Choose what Vestmark actually needs."
+      ]
+    }
+  ],
+  "pitches": {
+    "eu": [
+      {
+        "id": "eu1",
+        "kind": "stats",
+        "cue": null,
+        "kicker": "Exhibit A · European Union",
+        "title": "27 countries. One market.",
+        "stats": [
+          {
+            "big": "27",
+            "small": "member countries"
+          },
+          {
+            "big": "21",
+            "small": "use the euro (Bulgaria joined in 2026)"
+          },
+          {
+            "big": "1993",
+            "small": "founded by the Maastricht Treaty"
+          }
+        ]
+      },
+      {
+        "id": "eu2",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit B · The single market",
+        "title": "Trade with no tariffs",
+        "bullets": [
+          "Goods, services, people and money move freely between members.",
+          "No tariffs (taxes on trade) inside the EU.",
+          "For Vestmark: 60% of your trade would cross no customs line at all."
+        ]
+      },
+      {
+        "id": "eu3",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit C · Shared rules",
+        "title": "Fish don't respect borders",
+        "bullets": [
+          "Members follow EU law and common product standards.",
+          "Common Fisheries Policy: every year the EU Council sets a total allowable catch for each fish stock.",
+          "That catch is split among members as national quotas. Members' waters are managed together."
+        ]
+      },
+      {
+        "id": "eu4",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit D · A seat at the table",
+        "title": "A voice in Europe",
+        "bullets": [
+          "Your ministers vote in the Council of the EU.",
+          "Your voters elect members of the European Parliament.",
+          "Small countries gain bargaining power by negotiating as part of a large bloc."
+        ]
+      }
+    ],
+    "nato": [
+      {
+        "id": "nato1",
+        "kind": "stats",
+        "cue": null,
+        "kicker": "Exhibit A · NATO",
+        "title": "Article 5",
+        "lead": "An armed attack against one member is treated as an attack against them all.",
+        "stats": [
+          {
+            "big": "32",
+            "small": "member countries"
+          },
+          {
+            "big": "1949",
+            "small": "year founded"
+          },
+          {
+            "big": "5%",
+            "small": "of GDP on defense: the goal by 2035"
+          }
+        ]
+      },
+      {
+        "id": "nato2",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit B · What members do",
+        "title": "Defense is a team sport",
+        "bullets": [
+          "Allied ships and aircraft patrol members' waters and airspace.",
+          "Members train together and host allied exercises.",
+          "Forces plan under a shared command."
+        ]
+      },
+      {
+        "id": "nato3",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit C · The price of admission",
+        "title": "What NATO asks",
+        "bullets": [
+          "In 2025, allies agreed to work toward spending 5% of GDP on defense and security by 2035.",
+          "Members may host allied troops and bases.",
+          "NATO is a defense alliance. It does not set trade, fishing or oil rules."
+        ]
+      }
+    ],
+    "un": [
+      {
+        "id": "un1",
+        "kind": "stats",
+        "cue": null,
+        "kicker": "Exhibit A · United Nations",
+        "title": "Nearly every country on Earth",
+        "stats": [
+          {
+            "big": "193",
+            "small": "member states"
+          },
+          {
+            "big": "1945",
+            "small": "founded after World War II"
+          },
+          {
+            "big": "NYC",
+            "small": "headquarters"
+          }
+        ]
+      },
+      {
+        "id": "un2",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit B · The Law of the Sea (UNCLOS)",
+        "title": "Your 200 nautical miles",
+        "bullets": [
+          "The UN Convention on the Law of the Sea gives each coastal country an Exclusive Economic Zone reaching 200 nautical miles from its coast.",
+          "Inside it, the country controls the fishing, oil and gas.",
+          "It also sets rules for ships passing through and for claims to the seabed."
+        ]
+      },
+      {
+        "id": "un3",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit C · Peoples and votes",
+        "title": "Self-determination",
+        "bullets": [
+          "The UN Charter recognizes the self-determination of peoples.",
+          "The UN can help countries organize and observe peaceful votes.",
+          "Agencies like the Food and Agriculture Organization help members manage food and fisheries."
+        ]
+      },
+      {
+        "id": "un4",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit D · How decisions get made",
+        "title": "Every voice counts. Some count more.",
+        "bullets": [
+          "General Assembly: one country, one vote.",
+          "Security Council: 15 members, and 5 permanent members can each veto a decision.",
+          "Peacekeepers only go where the Security Council agrees to send them."
+        ]
+      }
+    ],
+    "arctic": [
+      {
+        "id": "ac1",
+        "kind": "stats",
+        "cue": null,
+        "kicker": "Exhibit A · Arctic Council",
+        "title": "The people who live up north",
+        "stats": [
+          {
+            "big": "8",
+            "small": "Arctic states"
+          },
+          {
+            "big": "6",
+            "small": "Indigenous Permanent Participants"
+          },
+          {
+            "big": "1996",
+            "small": "year founded"
+          }
+        ]
+      },
+      {
+        "id": "ac2",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit B · Indigenous peoples at the table",
+        "title": "A permanent seat",
+        "bullets": [
+          "Six Indigenous peoples' organizations, including the Saami Council and the Inuit Circumpolar Council, are Permanent Participants.",
+          "They are consulted on the Council's work and decisions.",
+          "Almost no other international body gives Indigenous peoples this kind of seat."
+        ]
+      },
+      {
+        "id": "ac3",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit C · Rules for a melting Arctic",
+        "title": "When the ice opens",
+        "bullets": [
+          "2011: the Arctic Search and Rescue Agreement, the first binding treaty made under the Council.",
+          "2013: an agreement to prepare for and respond to oil spills at sea.",
+          "Working groups study shipping, pollution and wildlife."
+        ]
+      },
+      {
+        "id": "ac4",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit D · How it works",
+        "title": "Small, cheap, by agreement",
+        "bullets": [
+          "Decisions are made by consensus: everyone has to agree.",
+          "It does not deal with military security.",
+          "Only states with Arctic territory can be members."
+        ]
+      }
+    ],
+    "opec": [
+      {
+        "id": "op1",
+        "kind": "stats",
+        "cue": null,
+        "kicker": "Exhibit A · OPEC",
+        "title": "The producers' club",
+        "stats": [
+          {
+            "big": "1960",
+            "small": "founded in Baghdad"
+          },
+          {
+            "big": "~40%",
+            "small": "of the world's crude oil comes from members"
+          },
+          {
+            "big": "~60%",
+            "small": "of oil traded between countries"
+          }
+        ]
+      },
+      {
+        "id": "op2",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit B · How OPEC works",
+        "title": "Producing together",
+        "bullets": [
+          "Ministers meet to raise or lower how much oil members produce.",
+          "Each member agrees to a production level, so prices stay steadier.",
+          "Since 2016, OPEC+ has added Russia and other producers to these deals."
+        ]
+      },
+      {
+        "id": "op3",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit C · Who's in",
+        "title": "Members on three continents",
+        "bullets": [
+          "Members include Saudi Arabia, Iraq, Iran, Kuwait, Nigeria, Algeria, Libya and Venezuela.",
+          "Headquarters: Vienna, Austria.",
+          "Members control most of the world's proven oil reserves."
+        ]
+      }
+    ],
+    "unasur": [
+      {
+        "id": "us1",
+        "kind": "stats",
+        "cue": null,
+        "kicker": "Exhibit A · UNASUR",
+        "title": "The Union of South American Nations",
+        "stats": [
+          {
+            "big": "2008",
+            "small": "treaty signed in Brasília"
+          },
+          {
+            "big": "12",
+            "small": "founding nations: all of South America"
+          },
+          {
+            "big": "Quito",
+            "small": "headquarters at the Middle of the World"
+          }
+        ]
+      },
+      {
+        "id": "us2",
+        "kind": "art",
+        "cue": null,
+        "kicker": "Exhibit B · Our home",
+        "title": "A headquarters on the equator",
+        "lead": "A landmark building beside the Middle of the World monument outside Quito, built for more than $40 million.",
+        "art": "Illustration of a bold modern cantilevered headquarters building beside a stone equator monument on a sunny Andean plateau, flags out front, no text."
+      },
+      {
+        "id": "us3",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit C · The dream",
+        "title": "One continent, one future",
+        "bullets": [
+          "A trading bloc for all of South America.",
+          "Plans for a South American parliament in Cochabamba, Bolivia.",
+          "Shared roads, energy and infrastructure across the continent."
+        ]
+      },
+      {
+        "id": "us4",
+        "kind": "list",
+        "cue": null,
+        "kicker": "Exhibit D · Why Vestmark?",
+        "title": "Port Espérance is South American",
+        "bullets": [
+          "UNASUR is a union of South American states.",
+          "Through Port Espérance, Vestmark already has a foot on the continent.",
+          "Get in early, before the union grows again."
+        ]
+      }
+    ]
+  }
+}
