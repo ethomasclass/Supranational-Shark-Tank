@@ -49,6 +49,13 @@ Each organization is pitched by an invented envoy with a distinct personality. N
 | **OPEC** | Dr. Leila Haddad, economist, OPEC Secretariat, Vienna | Brisk, confident, loves charts | Higher, steadier oil prices for producers who work together |
 | **UNASUR** (the dud) | Rodrigo Valcárcel, secretary for integration, Quito | Charming, sincere, nostalgic, big vision | A South American union with a grand headquarters, open borders and shared infrastructure, through Port Espérance |
 
+**Every pitch follows the same order** so students can fill in the tracker box as they listen:
+1. Who I am (name, role).
+2. **What my organization does**: its purpose in the world in one or two plain sentences, the definition students write in "What it does" (for example: the EU joins its members into one market with shared laws; NATO is a mutual defense alliance; the UN works for peace, security and human rights; the Arctic Council is a forum where Arctic states and Indigenous peoples cooperate; OPEC coordinates its members' oil production; UNASUR is a union meant to integrate South America).
+3. The promise to Vestmark.
+4. What members are expected to do (the cost, stated or hinted).
+5. A closing line.
+
 Clues the pitches and Q&A should plant:
 - **EU:** fishing quotas are shared under a common policy (that matters to the islands); members follow EU law; the more you join, the more you give up.
 - **NATO:** members are expected to spend on defense and host exercises; it is a defense alliance, not a trade deal.

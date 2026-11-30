@@ -65,6 +65,7 @@
     .o-head img { width: .62in; height: .62in; object-fit: cover; object-position: top; border: 2px solid var(--ink); filter: grayscale(1); }
     .row { padding: .04in .12in .02in; border-bottom: 1px solid var(--line); font-size: 9pt; }
     .row .lines i { height: .25in; }
+    .row.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 .2in; }
     .connect { background: var(--tint-soft); padding: .04in .12in .03in; border-bottom: 1.5px solid var(--ink); }
     .connect .tab { margin-bottom: .03in; }
     .connect .qq { font-size: 9pt; line-height: 1.3; margin-top: .02in; }
@@ -142,8 +143,8 @@
           <div class="o-name"><h2>${o.name}</h2><div>${o.who}</div></div>
           <img src="assets/img/heads/${o.id}.png" alt="">
         </div>
-        <div class="row"><b>The promise.</b> What does this organization offer Vestmark?${lines(1)}</div>
-        <div class="row"><b>The cost.</b> What would Vestmark have to give up or follow? Use a briefing clue.${lines(1)}</div>
+        <div class="row"><b>What it does.</b> In your own words, what is this organization's job in the world?${lines(1)}</div>
+        <div class="row two"><div><b>The promise.</b> What it offers Vestmark${lines(1)}</div><div><b>The cost.</b> What Vestmark gives up (use a clue)${lines(1)}</div></div>
         <div class="connect"><span class="tab">Unit 4 connection</span>
           <div class="qq">${o.q}</div>${lines(2)}
         </div>
