@@ -76,11 +76,24 @@ Everything is in dollars, so the tracker has one column to add.
 
 Final = returns + events − sovereignty.
 
-## Look: the summit hall
+## Look: the summit stage (locked Nov 30)
 
-- **Setting:** a modern international summit hall: a curved delegate table, a row of flags, simultaneous-translation booths, a big screen behind the speaker's podium (it replaces the easel), and night windows over a harbor.
-- **Art style** (for Google Flow, from Ellis's reference illustration): contemporary indie character illustration. Loose, scratchy ink-and-pencil linework with visible sketch strokes; flat, slightly offset color fills with fine grain; a muted, desaturated palette (slate purple, charcoal, warm grey, faded navy) with warm pink blush on cheeks, nose, knuckles and knees; elongated limbs; large expressive heavy-lidded eyes; relaxed, slightly asymmetrical stances; personality shown through clothing details and accessories. No logos or real brand names on clothing.
-- **All art is made in Google Flow** (on the ssracingleagues account): envoy sprites with mouth frames, the minister, the summit hall, exhibits, the Vestmark map, front pages and organization badges. Exact text and numbers are laid over the art in code, because Flow garbles text.
+All art is made in Google Flow (ssracingleagues account, project "Nov 30 - 14:10"). Exact text and numbers are laid over the art in code, because Flow garbles text.
+
+**Stage (one background for every pitch):** a close, straight-on broadcast shot. A walnut-and-brass lectern fills the bottom left; its flat top sits about 65% of the way down the frame and its front runs off the bottom edge, so the speaker stands behind it and is seen from the waist up. A spotlight pool sits behind the lectern. A flat presentation screen faces the camera on the right half; exhibits are drawn on it in code (inner glass at x 585-1139, y 137-476 of a 1188x662 frame). Navy acoustic panels, amber light strips, warm haze.
+
+**Vestmark host symbols on the stage:**
+- Flag: deep teal field, white Nordic cross, a small gold eight-pointed star in the upper hoist corner (the star stands for the Isfjell Islands). Three flags stand behind the lectern.
+- Seal: a round brushed-brass seal above the screen: a ring of small stars, a longship on waves, a leaping fish, and the gold eight-pointed star. No lettering.
+
+**Character style block** (paste before every character prompt):
+> Semi-realistic modern illustrated character, like a polished animated feature concept or high-end editorial illustration: natural human proportions (not oversized head, not cartoony), clean smooth confident lines with soft tapered edges, smooth painterly shading with soft gradients, subtle warm blush on cheeks and nose, refined palette with warm skin tones. [character] Framed from mid-thigh up so they fill most of the frame, facing the viewer at a slight three-quarter angle, a little space above the head. Plain solid flat chroma-key green background (#00B140), no shadow on the background, no text, no logos, no other people. Mouth closed.
+
+**Cast (base frames made):** Astrid Holmvik (minister, teal suit, star brooch), Margit Vandenberg (EU, royal blue suit, folder), Gen. Ruth Okafor-Brandt (NATO, navy dress uniform, tablet, arms folded), Amadou Diallo (UN, charcoal three-piece, open hands), Nils Aikio (Arctic Council, navy blazer over a shirt with Sámi woven trim), Dr. Leila Haddad (OPEC, burgundy blazer, tablet), Rodrigo Valcárcel (UNASUR, cream linen suit, hand on heart).
+
+**Sprite frames per character:** closed (base), mid, open, oo, blink, each made as a Flow *edit* of the base ("Change ONLY her mouth ... keep everything else exactly identical"), always edited from the closed base, never chained. Optional extras: mid2, open2. Frames are keyed off the green in code and scaled per character so heads match; the lectern and microphone are a foreground layer cut from the stage, so the speaker stands behind them.
+
+**Mockup:** a working stage mockup (General Okafor-Brandt with a sample Article 5 exhibit) proved the layering: background, speaker frames, lectern/mic overlay, exhibit on the screen, lower-third name card, word-by-word captions.
 
 ## Build order
 
